@@ -24,7 +24,7 @@ install-poetry:
 setup:
 	sudo add-apt-repository ppa:deadsnakes/ppa
 	sudo apt install python3.14
-	sudo apt install python3.14-venv python3-venv
+	sudo apt install python3.14-venv
 
 install-root-project:
 	${MAKE} install-poetry
