@@ -1,0 +1,26 @@
+name: "Public repository readiness"
+
+on:
+  push:
+    branches:
+      - "**"
+  pull_request:
+    types: [opened, reopened]
+  schedule:
+    - cron: "0 6 * * 1"
+
+permissions:
+  contents: read
+
+jobs:
+  check-readiness:
+    name: "Check readiness"
+    runs-on: ubuntu-latest
+    timeout-minutes: 2
+    steps:
+      - name: "Checkout code"
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 #v7.0.1
+      - name: "Self-test the readiness checker"
+        run: sh scripts/check-readiness.sh --self-test
+      - name: "Check file-based readiness items (R01, R02, R05, R07, R08, R09, R13)"
+        run: sh scripts/check-readiness.sh
