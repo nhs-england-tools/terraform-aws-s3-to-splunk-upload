@@ -17,6 +17,9 @@ A diagram of the architecture is provided below.
     - [Testing](#testing)
   - [Architecture](#architecture)
     - [Diagrams](#diagrams)
+  - [Support](#support)
+  - [Contributing](#contributing)
+  - [Security](#security)
   - [Licence](#licence)
 
 ## Setup
@@ -111,6 +114,18 @@ There are `make` tasks for you to configure to run your tests. Run `make test` t
 ### Diagrams
 
 ![diagram](./s3_to_splunk_module_diagram.svg)
+
+## Support
+
+This module is **maintained** by the Engineering Experience team at NHS England (see [CODEOWNERS](./.github/CODEOWNERS)). Raise questions, bug reports and feature requests as [GitHub issues](https://github.com/nhs-england-tools/terraform-aws-s3-to-splunk-upload/issues/new/choose).
+
+## Contributing
+
+Contributions are welcome. See the [contributing guidelines](./docs/CONTRIBUTING.md) for how to propose changes and run the tests.
+
+## Security
+
+Do not report security vulnerabilities in public issues. See the [security policy](./.github/SECURITY.md).
 
 ## Licence
 
